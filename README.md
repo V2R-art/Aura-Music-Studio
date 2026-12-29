@@ -6,10 +6,10 @@ A free, ad-free Android music & video player built purely with the **Android SDK
 
 ## 📥 Download (Beta APK)
 - **Latest Release:** [Download APK from Releases](https://github.com/V2R-art/Aura-Music-Studio/releases)
-- **VirusTotal Scan:** *(Add your scan link here once uploaded)*
+- **VirusTotal Scan:** *(https://www.virustotal.com/gui/file/ae02c1719bd57eabc99457dd1fa0a6d21e96fb850b9b8f796900cf0b769cff0b?nocache=1)*
 
 ## 🔥 Features
-- 🪶 **Insanely tiny (~400 KB APK):** Pure Android SDK, zero external libraries, works on every CPU architecture.
+- 🪶 **Insanely tiny (~700 KB APK):** Pure Android SDK, zero external libraries, works on every CPU architecture.
 - 🚫 **Completely free & ad-free:** Uninterrupted background playback, even with your screen off.
 - 💎 **Real Liquid Glass UI:** Floating bottom bar with live glass refraction, adjustable blur & edge-lighting sliders, 4 built-in themes, downloadable custom fonts, and per-screen transitions.
 - 🎵 **All your media in one place:** Stream YouTube Music, download for offline listening, auto-save tracks while playing, plus play local audio and videos straight from your phone.
@@ -25,5 +25,3 @@ A free, ad-free Android music & video player built purely with the **Android SDK
 - **Battery usage:** Slightly heavier on battery than basic players due to the internal `WebView` engine and real-time blur/refraction rendering.
 - **Unofficial / outside Play Store:** Requires signing in with a Google account (**using a spare/throwaway account is recommended**) because YouTube currently blocks unsigned playback with its bot-verification check.
 
-## 📸 Screenshots
-*(Add your English screenshots here)*
